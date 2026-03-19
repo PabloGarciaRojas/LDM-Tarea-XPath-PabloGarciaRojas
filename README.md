@@ -14,6 +14,7 @@ RESULTADO:
 ]
 
 Reto 2: Atributos y negaciones. No todos nuestros recursos son documentos estándar. Queremos identificar aquellos materiales que tienen un formato especial. Selecciona los ID (el atributo id) de todos los recursos cuyo formato no sea "PDF".
+RESULTADO:
 
 En este, uso @formato!= para que sean los recursos que no utilizan PDF por lo que es una expresión de negación.
 RESULTADO:
@@ -21,9 +22,22 @@ RESULTADO:
 
 Reto 3: Manejo de múltiples nodos (Autores). La colaboración es clave en la ciencia. Localiza y muestra únicamente el nombre del primer autor de aquellos recursos que han sido publicados después del año 2015.
 
-En este, añado dentro de recurso que el año sea mayor a 2015 con un > y que solamente muestre un autor.
+En este, añado dentro de recurso que el año sea mayor a 2015 con un > y que solamente muestre el primer autor de cada recurso.
 RESULTADO:
-
+[
+	"Robie, J.",
+	"Kay, M.",
+	"WHATWG",
+	"Atkins, T.",
+	"ECMA International",
+	"Ben Frain",
+	"W3C",
+	"Wright, A.",
+	"W3C",
+	"W3C",
+	"Eric Meyer",
+	"Noel Rappin"
+]
 
 Reto 4: Consultas de complejidad técnica (Nivel y Categoría). Buscamos material para un seminario avanzado de arquitectura de datos. Necesitamos los títulos de los recursos que pertenezcan a las categorías de "XPath" o "XSLT" y que tengan un nivel de dificultad de 5.
 
